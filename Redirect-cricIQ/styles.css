@@ -1,0 +1,143 @@
+:root {
+  --primary: #2196f3;
+  --text-dark: #0f172a;
+  --text-light: #64748b;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Inter", sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #eef2ff, #f8fafc);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.container {
+  max-width: 380px;
+  width: 100%;
+  padding: 24px;
+  text-align: center;
+}
+
+.illustration img {
+  width: 300px;
+  margin-bottom: 20px;
+}
+
+h1 {
+  font-size: 22px;
+  font-weight: 700;
+  color: var(--text-dark);
+  margin-bottom: 10px;
+}
+
+h1 span {
+  color: var(--primary);
+}
+
+.subtitle {
+  font-size: 14px;
+  color: var(--text-light);
+  margin-bottom: 20px;
+}
+
+.info-card {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 14px;
+  border-radius: 12px;
+  background: rgba(33, 150, 243, 0.08);
+  margin-bottom: 20px;
+  text-align: left;
+}
+
+.icon-wrapper {
+  width: 40px;
+  height: 40px;
+  background: var(--primary);
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0; /* Prevents icon from squishing */
+}
+
+.icon-wrapper svg {
+  width: 18px;
+  height: 18px;
+}
+
+.content h3 {
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.content p {
+  font-size: 13px;
+  color: var(--text-light);
+}
+
+.store-buttons {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-bottom: 20px;
+  align-items: center;
+}
+
+.store-badge {
+  display: flex;
+  align-items: center;
+  background: #000000;
+  color: #ffffff;
+  padding: 5px 16px;
+  border-radius: 8px;
+  text-decoration: none;
+  min-width: 200px;
+  border: 1px solid #a6a6a6;
+  transition: transform 0.2s ease;
+}
+
+.store-badge:hover {
+  transform: scale(1.03);
+}
+
+.play-icon img {
+  width: 32px;
+  height: 32px;
+  margin-right: 12px;
+  object-fit: contain;
+}
+
+.badge-text {
+  display: flex;
+  flex-direction: column;
+  text-align: left;
+  line-height: 1.2;
+}
+
+.badge-text span {
+  font-size: 10px;
+  font-weight: 400;
+  letter-spacing: 0.2px;
+  text-transform: uppercase;
+}
+
+.badge-text strong {
+  font-size: 19px;
+  font-weight: 500;
+  font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+
+.timer {
+  font-size: 13px;
+  color: var(--text-light);
+}
